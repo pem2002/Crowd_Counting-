@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crowd Counting Result</title>
+    <style>
+        body {
+            background-color: #d8efff;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #0a4f79;
+            margin-top: 20px;
+        }
+        img {
+            width: 80%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        .count {
+            font-size: 24px;
+            color: #0a4f79;
+            margin: 20px 0;
+        }
+        .percentage {
+            font-size: 20px;
+            color: #0a4f79;
+            margin: 10px 0;
+        }
+        a {
+            color: #0a4f79;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Crowd Counting Result</h1>
+    <div class="count">Total People Detected: {{ count }}</div>
+    <div class="percentage">Percentage of Image Covered by People: {{ percentage|floatformat:2 }}%</div>
+    <img src="{{ image_url }}" alt="Processed Image">
+    <br><br>
+    <button onclick="window.location.href='{% url 'index' %}'" style="background-color: #0a4f79; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Back to Home</button>
+    <br><br>
+    <a href="{% url 'index' %}">Upload Another Image</a>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - Crowd Counting</title>
+    {% load static %}
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: white;
+            margin-top: 20px;
+        }
+        h2 {
+            color: white;
+        }
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .person {
+            text-align: center;
+        }
+        .person img {
+            width: 200px;
+            height: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+        .contact {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        a {
+            color: #0a4f79;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Crowd Counting</h1>
+    <h2>About Us</h2>
+    <div class="team">
+        <div class="person">
+            <img src="{% static 'detector/pem lham.PNG' %}" alt="Pem Lham Thingh">
+            <div class="contact">
+                <strong>Pem Lham Thingh</strong><br>
+                Contact: 77619587
+            </div>
+        </div>
+        <div class="person">
+            <img src="{% static 'detector/yula .jpg' %}" alt="Kinley Wangmo">
+            <div class="contact">
+                <strong>Kinley Wangmo</strong><br>
+                Contact: 17865637
+            </div>
+        </div>
+    </div>
+    <br>
+    <a href="{% url 'index' %}">Back to Home</a>
+</body>
+</html>
